@@ -1,0 +1,11 @@
+print("=== AI Basics ===")
+
+name = input("What is your name? ")
+
+print(f"Hello {name}!")
+print("Today I started my AI and Cybersecurity journey.")
+
+print("\nWhat I learned:")
+print("- What AI and LLMs are")
+print("- Basic Python input and output")
+print("- How variables work")
